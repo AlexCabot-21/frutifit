@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8">
+<title>FrutiFit se ha mudado</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://frutifit.github.io/privacidad.html">
+<script>
+// Lleva tus datos (guardados en este navegador) a la dirección nueva, en el
+// «#», que no se envía a ningún servidor.
+var destino = 'https://frutifit.github.io/privacidad.html', datos = {}, hay = false;
+try {
+  for (var i = 0; i < localStorage.length; i++) {
+    var k = localStorage.key(i);
+    if (k.indexOf('flutter.') === 0) { datos[k] = localStorage.getItem(k); hay = true; }
+  }
+} catch (e) {}
+location.replace(destino + (hay && 'privacidad.html' === 'app/'
+  ? '#mudanza=' + btoa(unescape(encodeURIComponent(JSON.stringify(datos))))
+  : location.search + location.hash));
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://frutifit.github.io/privacidad.html"></noscript>
+</head><body style="font-family:-apple-system,sans-serif;text-align:center;padding:40px">
+<p>FrutiFit está ahora en <a href="https://frutifit.github.io/privacidad.html">frutifit.github.io</a>.</p>
+</body></html>
